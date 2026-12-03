@@ -4,9 +4,12 @@ Source and built static site for [uncensored-nsfw-ai.pages.dev](https://uncensor
 
 This is an 18+ directory of uncensored AI image and video tools, local models, and related UIs. The live site is a static Cloudflare Pages project.
 
-## Tech
+## quantum layer
 
-**Built privacy first: no accounts, no sign up, no login. We never store your prompts, images, or uploads. Local models listed here run fully offline on your own hardware, so your work never leaves your device.**
+post-quantum encryption for prompts and outputs is in progress. it uses ml-kem (kyber), the nist-standardized algorithm built to resist quantum computers, so what you create stays private, not today and not after q-day.
+
+- post-quantum encryption on prompts and outputs (ml-kem)
+- built for the "harvest now, decrypt later" era
 
 ## What's in this repo
 
