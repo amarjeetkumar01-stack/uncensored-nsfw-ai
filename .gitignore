@@ -1,0 +1,31 @@
+# secrets and local env
+.env
+.env.*
+*.pem
+*.key
+*.p12
+auth.json
+secrets/
+.secret*
+
+# never commit cloud tokens
+# Set CLOUDFLARE_API_TOKEN in your shell or CI, not in this repo
+
+# python / node
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# wrangler / cloudflare local state
+.wrangler/
+.dev.vars
+.mf/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

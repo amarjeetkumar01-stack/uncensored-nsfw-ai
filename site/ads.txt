@@ -1,0 +1,5 @@
+# ads.txt for this site
+# After an ad network approves you, replace this file with the official lines they provide.
+# The file must be served at https://YOUR-DOMAIN/ads.txt
+# Example shape only, do not leave these placeholder values in place:
+# example.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

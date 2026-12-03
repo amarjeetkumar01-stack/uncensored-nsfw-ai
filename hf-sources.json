@@ -1,0 +1,10 @@
+{
+ "hf-moss-1": "https://huggingface.co/axiomofmind/Moss-image-nsfw-uncensored-lora/resolve/main/images/alternative-comparison-checkpoint-1750-scale-0p7-1-rear-bedside-pose.png",
+ "hf-moss-2": "https://huggingface.co/axiomofmind/Moss-image-nsfw-uncensored-lora/resolve/main/images/alternative-comparison-checkpoint-1750-scale-0p7-2-reclining-sofa-side-pose.png",
+ "hf-moss-3": "https://huggingface.co/axiomofmind/Moss-image-nsfw-uncensored-lora/resolve/main/images/alternative-comparison-checkpoint-1750-scale-0p8-5-leather-chair-recline.png",
+ "hf-noctq-1": "https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1/resolve/main/images/02.jpg",
+ "hf-noctq-2": "https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1/resolve/main/images/03.jpg",
+ "hf-chatr-1": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/resolve/main/ComfyUI_workflows/woman.png",
+ "hf-kreanoct-1": "https://huggingface.co/Noctaluna/Krea2-Noct-Uncensored/resolve/main/images/01.jpg",
+ "hf-kreanoct-2": "https://huggingface.co/Noctaluna/Krea2-Noct-Uncensored/resolve/main/images/04.jpg"
+}
