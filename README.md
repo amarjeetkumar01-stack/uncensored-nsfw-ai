@@ -4,6 +4,10 @@ Source and built static site for [uncensored-nsfw-ai.pages.dev](https://uncensor
 
 This is an 18+ directory of uncensored AI image and video tools, local models, and related UIs. The live site is a static Cloudflare Pages project.
 
+## Tech
+
+**Built privacy first: no accounts, no sign up, no login. We never store your prompts, images, or uploads. Local models listed here run fully offline on your own hardware, so your work never leaves your device.**
+
 ## What's in this repo
 
 - Current build script and data: `build3.py`, `entries.py`, `guides.py`, plus the CSS/JS they load (`ab3.css`, `style2.css`, `type3.css`, `ads.js`, `app2.js`, `split3.js`, `motion.css`, `motion.js`, `typo.css`, `typo.js`)
