@@ -25,9 +25,41 @@ document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',
 if(window.adsInit)adsInit();
 }
 var KEY='nsfwai_age_ok_v1';
+var FKEY='nsfwai_follow_ok_v4';
 function pass(){H.classList.remove('locked');boot()}
-var ok=false;try{ok=localStorage.getItem(KEY)==='1'}catch(e){}
-if(ok){pass()}
+function unlock(){try{localStorage.setItem(FKEY,'1')}catch(e){}pass()}
+function showFollow(){
+  var ageEl=document.getElementById('g-age'),fol=document.getElementById('g-follow'),gate=document.getElementById('gate'),btn=document.getElementById('opened');
+  if(ageEl)ageEl.hidden=true;
+  if(fol)fol.hidden=false;
+  if(gate)gate.setAttribute('aria-labelledby','gf');
+  var items=[
+    {id:'followx',key:'nsfwai_follow_clicked_alan_v3'},
+    {id:'followsaka',key:'nsfwai_follow_clicked_saka_v3'},
+    {id:'followpain',key:'nsfwai_follow_clicked_painn_v4'}
+  ];
+  var ready={};
+  function enable(){if(btn&&btn.disabled)btn.disabled=false}
+  function allReady(){return items.every(function(it){return ready[it.id]})}
+  function clicked(it){try{return localStorage.getItem(it.key)==='1'}catch(e){return false}}
+  function mark(it){ready[it.id]=true;if(allReady())enable()}
+  function arm(it){
+    try{localStorage.setItem(it.key,'1')}catch(e){}
+    setTimeout(function(){mark(it)},3000);
+  }
+  items.forEach(function(it){
+    if(clicked(it))mark(it);
+    var el=document.getElementById(it.id);
+    if(el)el.addEventListener('click',function(){arm(it)});
+  });
+  function onBack(){items.forEach(function(it){if(clicked(it))mark(it)})}
+  addEventListener('focus',onBack);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)onBack()});
+  if(btn)btn.addEventListener('click',function(){if(!btn.disabled)unlock()});
+}
+var ok=false,fok=false;try{ok=localStorage.getItem(KEY)==='1';fok=localStorage.getItem(FKEY)==='1'}catch(e){}
+if(fok){pass()}
+else if(ok){showFollow()}
 else{
 var d=document.getElementById('dd'),m=document.getElementById('dm'),y=document.getElementById('dy'),err=document.getElementById('gerr');
 for(var i=1;i<=31;i++)d.add(new Option(i,i));['January','February','March','April','May','June','July','August','September','October','November','December'].forEach(function(n,k){m.add(new Option(n,k+1))});var Y=new Date().getFullYear();for(var j=Y;j>=Y-100;j--)y.add(new Option(j,j));
@@ -35,6 +67,6 @@ document.getElementById('enter').addEventListener('click',function(){
 if(!d.value||!m.value||!y.value){err.textContent='Please pick your date of birth.';return}
 var now=new Date(),b=new Date(+y.value,+m.value-1,+d.value),age=now.getFullYear()-b.getFullYear();if(now<new Date(now.getFullYear(),b.getMonth(),b.getDate()))age--;
 if(age<18){err.textContent='Sorry, you must be 18 or older to enter.';setTimeout(function(){location.replace('https://www.google.com')},1600);return}
-try{localStorage.setItem(KEY,'1')}catch(e){}pass()});
+try{localStorage.setItem(KEY,'1')}catch(e){}showFollow()});
 document.getElementById('leave').addEventListener('click',function(){location.replace('https://www.google.com')});
 }
