@@ -25,7 +25,7 @@ document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',
 if(window.adsInit)adsInit();
 }
 var KEY='nsfwai_age_ok_v1';
-var FKEY='nsfwai_follow_ok_v4';
+var FKEY='nsfwai_follow_ok_v5';
 function pass(){H.classList.remove('locked');boot()}
 function unlock(){try{localStorage.setItem(FKEY,'1')}catch(e){}pass()}
 function showFollow(){
@@ -36,7 +36,8 @@ function showFollow(){
   var items=[
     {id:'followx',key:'nsfwai_follow_clicked_alan_v3'},
     {id:'followsaka',key:'nsfwai_follow_clicked_saka_v3'},
-    {id:'followpain',key:'nsfwai_follow_clicked_painn_v4'}
+    {id:'followpain',key:'nsfwai_follow_clicked_painn_v4'},
+    {id:'followpeng',key:'nsfwai_follow_clicked_peng_v3'}
   ];
   var ready={};
   function enable(){if(btn&&btn.disabled)btn.disabled=false}
