@@ -25,10 +25,10 @@
 .gbtn-col{flex-direction:column;margin-top:4px;gap:8px}
 .gfollow{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:6px;font-weight:500;font-size:.9rem;text-decoration:none}
 .gfollow img{width:22px;height:22px;border-radius:50%;object-fit:cover;flex:none}
-#followx{background:#0d0d0d;color:#fff}
-#followx:hover{background:#2b2b2b}
-#followsaka,#followpain,#followpeng{background:#fff;color:#0d0d0d;border:1px solid var(--line2)}
-#followsaka:hover,#followpain:hover,#followpeng:hover{border-color:#0d0d0d}
+#followsaka{background:#0d0d0d;color:#fff}
+#followsaka:hover{background:#2b2b2b}
+#followisra{background:#fff;color:#0d0d0d;border:1px solid var(--line2)}
+#followisra:hover{border-color:#0d0d0d}
 #opened{border:1px solid var(--line2);background:#fff;color:#0d0d0d}
 #opened:disabled{opacity:.4;cursor:not-allowed}
 #opened:not(:disabled){cursor:pointer}

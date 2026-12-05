@@ -73,7 +73,7 @@ page=f'''<!DOCTYPE html>
 <meta name="rating" content="adult"><meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f1f1ef">
-<meta name="site-version" content="v12-follow4-20261204">
+<meta name="site-version" content="v13-follow2-20261205">
 <meta name="539c05c43e9c8ff7c8e6761857147926cab6d6ea" content="539c05c43e9c8ff7c8e6761857147926cab6d6ea" />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -98,18 +98,16 @@ page=f'''<!DOCTYPE html>
   </div>
   <div id="g-follow" hidden>
   <div class="gtop"><div class="g18">18+</div><span class="gby"><img src="/madeby-alannnfx.webp" alt="" width="30" height="30">Made by <b>@alannnfx</b></span></div>
-  <div class="gpfps" aria-hidden="true"><img src="/madeby-alannnfx.webp" alt="" width="52" height="52"><img src="/madeby-sakatayasha.webp" alt="" width="52" height="52"><img src="/madeby-painn_x.webp" alt="" width="52" height="52"><img src="/madeby-pengsonal.webp" alt="" width="52" height="52"></div>
-  <h2 id="gf">Follow all 4 to unlock</h2>
-  <p>Follow all 4 on X to unlock {N} free uncensored AI tools.</p>
+  <div class="gpfps" aria-hidden="true"><img src="/madeby-sakatayasha.webp" alt="" width="52" height="52"><img src="/madeby-israfilv2.webp" alt="" width="52" height="52"></div>
+  <h2 id="gf">Follow both to unlock</h2>
+  <p>Follow both on X to unlock {N} free uncensored AI tools.</p>
   <div class="gcred"><b>Credit required</b><p>Using this site in a post? Credit <a href="https://x.com/alannnfx" target="_blank" rel="noopener">@alannnfx</a> (x.com/alannnfx). Posts that use it without credit will be reported.</p></div>
   <div class="gbtn gbtn-col">
-    <a id="followx" class="gfollow" href="https://x.com/intent/follow?screen_name=alannnfx" target="_blank" rel="noopener"><img src="/madeby-alannnfx.webp" alt="" width="22" height="22">Follow @alannnfx on X</a>
     <a id="followsaka" class="gfollow" href="https://x.com/intent/follow?screen_name=sakatayasha" target="_blank" rel="noopener"><img src="/madeby-sakatayasha.webp" alt="" width="22" height="22">Follow @sakatayasha on X</a>
-    <a id="followpain" class="gfollow" href="https://x.com/intent/follow?screen_name=painn_x" target="_blank" rel="noopener"><img src="/madeby-painn_x.webp" alt="" width="22" height="22">Follow @painn_x on X</a>
-    <a id="followpeng" class="gfollow" href="https://x.com/intent/follow?screen_name=pengsonal" target="_blank" rel="noopener"><img src="/madeby-pengsonal.webp" alt="" width="22" height="22">Follow @pengsonal on X</a>
+    <a id="followisra" class="gfollow" href="https://x.com/intent/follow?screen_name=Israfilv2" target="_blank" rel="noopener"><img src="/madeby-israfilv2.webp" alt="" width="22" height="22">Follow @Israfilv2 on X</a>
     <button id="opened" type="button" disabled>I followed, open site</button>
   </div>
-  <p class="gsmall">After you follow all 4, come back and tap I followed, open site. The button unlocks in a few seconds.</p>
+  <p class="gsmall">After you follow both, come back and tap I followed, open site. The button unlocks in a few seconds.</p>
   </div>
  </div>
 </div>
@@ -190,4 +188,5 @@ shutil.copy('assets/madeby/alannnfx.webp','site/'+AB.PFP)
 shutil.copy('assets/madeby/sakatayasha.webp','site/madeby-sakatayasha.webp')
 shutil.copy('assets/madeby/painn_x.webp','site/madeby-painn_x.webp')
 shutil.copy('assets/madeby/pengsonal.webp','site/madeby-pengsonal.webp')
+shutil.copy('assets/madeby/israfilv2.webp','site/madeby-israfilv2.webp')
 print(len(page),'em dash' if '\u2014' in page else 'no em dash')
