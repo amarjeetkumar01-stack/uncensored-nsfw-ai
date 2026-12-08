@@ -73,10 +73,13 @@ page=f'''<!DOCTYPE html>
 <meta name="rating" content="adult"><meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f1f1ef">
-<meta name="site-version" content="v13-follow2-20261205">
+<meta name="site-version" content="v14-lang-20261208">
 <meta name="539c05c43e9c8ff7c8e6761857147926cab6d6ea" content="539c05c43e9c8ff7c8e6761857147926cab6d6ea" />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>(function(){{var K='nsfwai_lang_v1',S={{en:1,hi:1,es:1,pt:1,fr:1,de:1,ru:1,id:1,ja:1,zh:1}},H={{zh:'zh-Hans'}},l=null;try{{l=localStorage.getItem(K)}}catch(e){{}}
+if(!l||!S[l]){{l=null;var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var i=0;i<a.length;i++){{var b=String(a[i]||'').toLowerCase().split('-')[0];if(S[b]){{l=b;break}}}}}}
+l=l||'en';var D=document.documentElement;D.lang=H[l]||l;if(l!=='en')D.classList.add('i18n-wait');setTimeout(function(){{D.classList.remove('i18n-wait')}},2500)}})();</script>
 <script>var H=document.documentElement,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;</script>
 <style>{motion_css}
 {typo_css}
@@ -87,7 +90,7 @@ page=f'''<!DOCTYPE html>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
  <div class="gbox">
   <div id="g-age">
-  <div class="gtop"><div class="g18">18+</div><span class="gby"><img src="/madeby-alannnfx.webp" alt="" width="30" height="30">Made by <b>@alannnfx</b></span></div>
+  <div class="gtop"><div class="g18">18+</div><span class="gby"><img src="/madeby-alannnfx.webp" alt="" width="30" height="30">Made by <b>@alannnfx</b></span><div class="langsw"><button type="button" class="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M1.7 8h12.6M8 1.7c1.8 1.8 2.7 3.9 2.7 6.3S9.8 12.5 8 14.3C6.2 12.5 5.3 10.4 5.3 8S6.2 3.5 8 1.7z"/></svg><span class="langcur">EN</span><svg class="langchev" viewBox="0 0 10 6" width="9" height="6" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><ul class="langmenu" role="listbox" aria-label="Language" hidden></ul></div></div>
   <h2 id="gt">This site contains adult content. Are you 18 or older?</h2>
   <p>It lists AI tools that can make nudity and sexual content. Only enter if you are an adult and it is legal where you live.</p>
   <div class="dob"><label for="dd">Your date of birth</label><div class="row"><select id="dd" aria-label="Day"><option value="">Day</option></select><select id="dm" aria-label="Month"><option value="">Month</option></select><select id="dy" aria-label="Year"><option value="">Year</option></select></div></div>
@@ -96,24 +99,12 @@ page=f'''<!DOCTYPE html>
   <div class="gbtn"><button id="enter" type="button">Enter (I am 18+)</button><button id="leave" type="button">Leave</button></div>
   <p class="gsmall">Nothing involving minors, real people without consent or undress apps is listed here. By entering you agree to the <a href="/terms/">Terms and Policy</a>.</p>
   </div>
-  <div id="g-follow" hidden>
-  <div class="gtop"><div class="g18">18+</div><span class="gby"><img src="/madeby-alannnfx.webp" alt="" width="30" height="30">Made by <b>@alannnfx</b></span></div>
-  <div class="gpfps" aria-hidden="true"><img src="/madeby-sakatayasha.webp" alt="" width="52" height="52"><img src="/madeby-israfilv2.webp" alt="" width="52" height="52"></div>
-  <h2 id="gf">Follow both to unlock</h2>
-  <p>Follow both on X to unlock {N} free uncensored AI tools.</p>
-  <div class="gcred"><b>Credit required</b><p>Using this site in a post? Credit <a href="https://x.com/alannnfx" target="_blank" rel="noopener">@alannnfx</a> (x.com/alannnfx). Posts that use it without credit will be reported.</p></div>
-  <div class="gbtn gbtn-col">
-    <a id="followsaka" class="gfollow" href="https://x.com/intent/follow?screen_name=sakatayasha" target="_blank" rel="noopener"><img src="/madeby-sakatayasha.webp" alt="" width="22" height="22">Follow @sakatayasha on X</a>
-    <a id="followisra" class="gfollow" href="https://x.com/intent/follow?screen_name=Israfilv2" target="_blank" rel="noopener"><img src="/madeby-israfilv2.webp" alt="" width="22" height="22">Follow @Israfilv2 on X</a>
-    <button id="opened" type="button" disabled>I followed, open site</button>
-  </div>
-  <p class="gsmall">After you follow both, come back and tap I followed, open site. The button unlocks in a few seconds.</p>
-  </div>
  </div>
 </div>
 <div id="site"><div class="shell">
 <header class="top"><a class="logo" href="#top">NSFW AI<sup>&reg;</sup></a>
  <nav aria-label="Main"><a href="#hf">New models</a><a href="#list">The list</a><a href="#list" data-jump="image">Image</a><a href="#list" data-jump="video">Video</a><a href="#list" data-jump="local">Local</a><a href="#list" data-jump="online">Online</a><a href="#list" data-jump="llm">LLM</a><a href="#best">Best models</a></nav>
+ <div class="langsw"><button type="button" class="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M1.7 8h12.6M8 1.7c1.8 1.8 2.7 3.9 2.7 6.3S9.8 12.5 8 14.3C6.2 12.5 5.3 10.4 5.3 8S6.2 3.5 8 1.7z"/></svg><span class="langcur">EN</span><svg class="langchev" viewBox="0 0 10 6" width="9" height="6" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><ul class="langmenu" role="listbox" aria-label="Language" hidden></ul></div>
  {AB.chip()}
  <a class="tbtn" href="#list">See the list</a>
 </header>
@@ -175,6 +166,34 @@ page=f'''<!DOCTYPE html>
 {JS.replace('/*MOTION*/',motion_js+chr(10)+typo_js)}
 </script>
 </body></html>'''
+
+# ---- i18n: wrap translatable text, inject translations and switcher runtime ----
+import sys,json
+sys.path.insert(0,'i18n')
+from wrap import wrap
+LANG_CSS=open('i18n/lang.css').read()
+I18N_JS=open('i18n/i18n.js').read()
+I18N_DATA=json.load(open('i18n/translations.json'))
+def add_i18n(h):
+    h=wrap(h)
+    blob='<style id="lang-css">'+LANG_CSS+'</style>\n'
+    h=h.replace('</head>',blob+'</head>',1)
+    open('site/i18n-data.js','w').write('window.I18N_DATA='+json.dumps(I18N_DATA,ensure_ascii=False,separators=(',',':'))+';\n')
+    js='<script src="/i18n-data.js"></script>\n<script>'+I18N_JS+'</script>\n'
+    # runtime goes before the app scripts so it is ready when they run
+    h=h.replace('<script>\n/* Ad slots.',js+'<script>\n/* Ad slots.',1) if '<script>\n/* Ad slots.' in h else h.replace('</body>',js+'</body>',1)
+    return h
+
+TERMS_LANGSW='<div class="langsw"><button type="button" class="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M1.7 8h12.6M8 1.7c1.8 1.8 2.7 3.9 2.7 6.3S9.8 12.5 8 14.3C6.2 12.5 5.3 10.4 5.3 8S6.2 3.5 8 1.7z"/></svg><span class="langcur">EN</span><svg class="langchev" viewBox="0 0 10 6" width="9" height="6" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><ul class="langmenu" role="listbox" aria-label="Language" hidden></ul></div>'
+TERMS_EARLY="<script>(function(){var K='nsfwai_lang_v1',S={en:1,hi:1,es:1,pt:1,fr:1,de:1,ru:1,id:1,ja:1,zh:1},H={zh:'zh-Hans'},l=null;try{l=localStorage.getItem(K)}catch(e){}\nif(!l||!S[l]){l=null;var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var i=0;i<a.length;i++){var b=String(a[i]||'').toLowerCase().split('-')[0];if(S[b]){l=b;break}}}\nl=l||'en';var D=document.documentElement;D.lang=H[l]||l;if(l!=='en')D.classList.add('i18n-wait');setTimeout(function(){D.classList.remove('i18n-wait')},2500)})();</script>"
+_addi18n_base=add_i18n
+def add_i18n(h):
+    h=_addi18n_base(h)
+    if '<div class="top"><a class="bk"' in h and 'class="langsw"' not in h:
+        h=h.replace('<a class="abmade "',TERMS_LANGSW+'<a class="abmade "',1)
+        h=h.replace('</head>',TERMS_EARLY+'\n</head>',1)
+    return h
+page=add_i18n(page)
 open('site/index.html','w').write(page)
 open('site/ads.txt','w').write("""# ads.txt for this site
 # After an ad network approves you, replace this file with the official lines they provide.
@@ -183,10 +202,6 @@ open('site/ads.txt','w').write("""# ads.txt for this site
 # example.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
 """)
 import os,shutil;os.makedirs('site/terms',exist_ok=True)
-open('site/terms/index.html','w').write(AB.terms('NSFW AI','https://uncensored-nsfw-ai.pages.dev',True,dict(ABV,bg='#f1f1ef')))
+open('site/terms/index.html','w').write(add_i18n(AB.terms('NSFW AI','https://uncensored-nsfw-ai.pages.dev',True,dict(ABV,bg='#f1f1ef'))))
 shutil.copy('assets/madeby/alannnfx.webp','site/'+AB.PFP)
-shutil.copy('assets/madeby/sakatayasha.webp','site/madeby-sakatayasha.webp')
-shutil.copy('assets/madeby/painn_x.webp','site/madeby-painn_x.webp')
-shutil.copy('assets/madeby/pengsonal.webp','site/madeby-pengsonal.webp')
-shutil.copy('assets/madeby/israfilv2.webp','site/madeby-israfilv2.webp')
 print(len(page),'em dash' if '\u2014' in page else 'no em dash')

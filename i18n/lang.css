@@ -1,0 +1,27 @@
+/* Language switcher */
+.langsw{position:relative;flex:none;display:inline-flex}
+.langbtn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;border:1px solid var(--line2,#d6d6d3);border-radius:999px;background:#fff;color:#0d0d0d;font:500 .8rem/1 var(--sans,Inter,system-ui,sans-serif);cursor:pointer;transition:border-color .2s}
+.langbtn:hover,.langbtn[aria-expanded="true"]{border-color:#0d0d0d}
+.langbtn:focus-visible{outline:2px solid #0d0d0d;outline-offset:2px}
+.langchev{transition:transform .2s}
+.langbtn[aria-expanded="true"] .langchev{transform:rotate(180deg)}
+.langmenu{position:absolute;top:calc(100% + 8px);right:0;z-index:10001;min-width:176px;margin:0;padding:6px;list-style:none;background:#fff;border:1px solid var(--line2,#d6d6d3);border-radius:12px;box-shadow:0 18px 40px -18px rgba(0,0,0,.35)}
+.langmenu[hidden]{display:none}
+.langmenu li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 10px;border-radius:8px;font:500 .86rem/1.2 var(--sans,Inter,system-ui,sans-serif);color:#0d0d0d;cursor:pointer;white-space:nowrap}
+.langmenu li:hover,.langmenu li:focus-visible{background:#f3f3f1;outline:0}
+.langmenu li svg{opacity:0;flex:none}
+.langmenu li.on svg{opacity:1}
+.langmenu li.on{font-weight:600}
+#gate .langsw{margin-left:auto}
+#gate .gtop{gap:10px}
+#gate .langmenu{z-index:10002}
+html.i18n-wait body{visibility:hidden}
+/* CJK and Cyrillic: keep letter spacing neutral */
+html:lang(ja) body,html:lang(zh-Hans) body{letter-spacing:0}
+@media (max-width:1100px){.top .langsw{margin-left:auto}.top .langsw ~ .abmade{margin-left:0}.top .langsw ~ .tbtn{margin-left:0}}
+@media (max-width:640px){.langbtn{height:32px;padding:0 9px;gap:5px}.langmenu{min-width:168px}.langmenu li{padding:10px}}
+@media (max-width:380px){.top .abmade .abt{display:none}.top .abmade{padding:3px}}
+@media (max-width:430px){.top .tbtn{display:none}}
+@media (max-width:400px){.top{gap:10px}.top .logo{font-size:1.1rem}}
+.top .langmenu{right:auto;left:0}
+@media (min-width:700px){.top .langmenu{left:auto;right:0}}

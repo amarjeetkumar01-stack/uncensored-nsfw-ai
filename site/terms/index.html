@@ -31,17 +31,157 @@ html.abpop-on #abpop{display:flex}html.abpop-on,html.abpop-on body{overflow:hidd
 #abpop button{flex:1 1 150px;min-height:44px;border-radius:999px;border:1px solid var(--ab-fg);font:600 14px/1 var(--ab-font);cursor:pointer;padding:0 16px}
 #abpop .abyes{background:var(--ab-acc);color:var(--ab-accfg);border-color:var(--ab-acc)}#abpop .abno{background:transparent;color:var(--ab-fg)}
 #abpop .abfine{margin:12px 0 0;font-size:11.5px}
-</style></head><body><div class="w">
-<div class="top"><a class="bk" href="/">&larr; Back to NSFW AI</a><a class="abmade " href="https://x.com/alannnfx" target="_blank" rel="noopener" aria-label="Made by @alannnfx on X"><img src="/madeby-alannnfx.webp" width="26" height="26" alt="" decoding="async"><span class="abt"><small>Made by</small><b>@alannnfx</b></span></a></div>
-<h1>Terms and Policy</h1><p class="up">NSFW AI (https://uncensored-nsfw-ai.pages.dev). Last updated Dec 1, 2026.</p>
-<div class="box"><p><b>Short version.</b> 18+ only. Free to use. If you use this site in a post or any content, credit <a href="https://x.com/alannnfx" target="_blank" rel="noopener">@alannnfx</a>. Uncredited use gets reported.</p></div>
-<h2>1. Adults only</h2><p>This site is for adults 18 and over. It lists AI tools that can make nudity and sexual content. If you are under 18, or this content is not legal where you live, leave now.</p>
-<h2>2. Credit is required</h2><p>You are welcome to share this site. If you use it, its list, its screenshots or its text in a post, video, thread, newsletter or any other content, you must credit <b>@alannnfx</b> and link to <a href="https://x.com/alannnfx" target="_blank" rel="noopener">https://x.com/alannnfx</a>.</p>
-<h2>3. Uncredited use gets reported</h2><p>Posts and content that use this site without credit will be reported to the platform they are posted on.</p>
-<h2>4. Links go to third-party sites</h2><p>Every tool listed here is made and run by someone else. Links open third-party sites with their own terms, prices and privacy rules. This site does not control them, is not affiliated with them and is not paid to list them.</p>
-<h2>5. No liability</h2><p>This site is provided as is, for information only, with no warranty. Models, offers and rules change often, so check each site before you use it. The owner of this site is not liable for anything that happens from using this site or any linked site, including any content you make.</p>
-<h2>6. Use it within the law</h2><p>Do not use any listed tool to make content involving minors, of real people without their consent, or to undress, face swap or deepfake anyone. Follow the law where you live and each tool's own terms.</p>
-<h2>7. Privacy</h2><p>There are no accounts here. Your answer to the first-visit popup is saved only in your own browser (localStorage).</p>
-<h2>8. Contact</h2><p>Questions or credit issues: <a href="https://x.com/alannnfx" target="_blank" rel="noopener">@alannnfx on X</a>.</p>
-<footer>Made by <a href="https://x.com/alannnfx" target="_blank" rel="noopener">@alannnfx</a></footer>
-</div></body></html>
+</style><style id="lang-css">/* Language switcher */
+.langsw{position:relative;flex:none;display:inline-flex}
+.langbtn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;border:1px solid var(--line2,#d6d6d3);border-radius:999px;background:#fff;color:#0d0d0d;font:500 .8rem/1 var(--sans,Inter,system-ui,sans-serif);cursor:pointer;transition:border-color .2s}
+.langbtn:hover,.langbtn[aria-expanded="true"]{border-color:#0d0d0d}
+.langbtn:focus-visible{outline:2px solid #0d0d0d;outline-offset:2px}
+.langchev{transition:transform .2s}
+.langbtn[aria-expanded="true"] .langchev{transform:rotate(180deg)}
+.langmenu{position:absolute;top:calc(100% + 8px);right:0;z-index:10001;min-width:176px;margin:0;padding:6px;list-style:none;background:#fff;border:1px solid var(--line2,#d6d6d3);border-radius:12px;box-shadow:0 18px 40px -18px rgba(0,0,0,.35)}
+.langmenu[hidden]{display:none}
+.langmenu li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 10px;border-radius:8px;font:500 .86rem/1.2 var(--sans,Inter,system-ui,sans-serif);color:#0d0d0d;cursor:pointer;white-space:nowrap}
+.langmenu li:hover,.langmenu li:focus-visible{background:#f3f3f1;outline:0}
+.langmenu li svg{opacity:0;flex:none}
+.langmenu li.on svg{opacity:1}
+.langmenu li.on{font-weight:600}
+#gate .langsw{margin-left:auto}
+#gate .gtop{gap:10px}
+#gate .langmenu{z-index:10002}
+html.i18n-wait body{visibility:hidden}
+/* CJK and Cyrillic: keep letter spacing neutral */
+html:lang(ja) body,html:lang(zh-Hans) body{letter-spacing:0}
+@media (max-width:1100px){.top .langsw{margin-left:auto}.top .langsw ~ .abmade{margin-left:0}.top .langsw ~ .tbtn{margin-left:0}}
+@media (max-width:640px){.langbtn{height:32px;padding:0 9px;gap:5px}.langmenu{min-width:168px}.langmenu li{padding:10px}}
+@media (max-width:380px){.top .abmade .abt{display:none}.top .abmade{padding:3px}}
+@media (max-width:430px){.top .tbtn{display:none}}
+@media (max-width:400px){.top{gap:10px}.top .logo{font-size:1.1rem}}
+.top .langmenu{right:auto;left:0}
+@media (min-width:700px){.top .langmenu{left:auto;right:0}}
+</style>
+<script>(function(){var K='nsfwai_lang_v1',S={en:1,hi:1,es:1,pt:1,fr:1,de:1,ru:1,id:1,ja:1,zh:1},H={zh:'zh-Hans'},l=null;try{l=localStorage.getItem(K)}catch(e){}
+if(!l||!S[l]){l=null;var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var i=0;i<a.length;i++){var b=String(a[i]||'').toLowerCase().split('-')[0];if(S[b]){l=b;break}}}
+l=l||'en';var D=document.documentElement;D.lang=H[l]||l;if(l!=='en')D.classList.add('i18n-wait');setTimeout(function(){D.classList.remove('i18n-wait')},2500)})();</script>
+</head><body><div class="w">
+<div class="top"><a class="bk" href="/"><span class="i18n">&larr; Back to NSFW AI</span></a><div class="langsw"><button type="button" class="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M1.7 8h12.6M8 1.7c1.8 1.8 2.7 3.9 2.7 6.3S9.8 12.5 8 14.3C6.2 12.5 5.3 10.4 5.3 8S6.2 3.5 8 1.7z"/></svg><span class="langcur">EN</span><svg class="langchev" viewBox="0 0 10 6" width="9" height="6" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><ul class="langmenu" role="listbox" aria-label="Language" hidden></ul></div><a class="abmade " href="https://x.com/alannnfx" target="_blank" rel="noopener" aria-label="Made by @alannnfx on X"><img src="/madeby-alannnfx.webp" width="26" height="26" alt="" decoding="async"><span class="abt"><small><span class="i18n">Made by</span></small><b>@alannnfx</b></span></a></div>
+<h1><span class="i18n">Terms and Policy</span></h1><p class="up"><span class="i18n">NSFW AI (https://uncensored-nsfw-ai.pages.dev). Last updated Dec 1, 2026.</span></p>
+<div class="box"><p><b><span class="i18n">Short version.</span></b> <span class="i18n">18+ only. Free to use. If you use this site in a post or any content, credit</span> <a href="https://x.com/alannnfx" target="_blank" rel="noopener">@alannnfx</a><span class="i18n">. Uncredited use gets reported.</span></p></div>
+<h2><span class="i18n">1. Adults only</span></h2><p><span class="i18n">This site is for adults 18 and over. It lists AI tools that can make nudity and sexual content. If you are under 18, or this content is not legal where you live, leave now.</span></p>
+<h2><span class="i18n">2. Credit is required</span></h2><p><span class="i18n">You are welcome to share this site. If you use it, its list, its screenshots or its text in a post, video, thread, newsletter or any other content, you must credit</span> <b>@alannnfx</b> <span class="i18n">and link to</span> <a href="https://x.com/alannnfx" target="_blank" rel="noopener"><span class="i18n">https://x.com/alannnfx</span></a>.</p>
+<h2><span class="i18n">3. Uncredited use gets reported</span></h2><p><span class="i18n">Posts and content that use this site without credit will be reported to the platform they are posted on.</span></p>
+<h2><span class="i18n">4. Links go to third-party sites</span></h2><p><span class="i18n">Every tool listed here is made and run by someone else. Links open third-party sites with their own terms, prices and privacy rules. This site does not control them, is not affiliated with them and is not paid to list them.</span></p>
+<h2><span class="i18n">5. No liability</span></h2><p><span class="i18n">This site is provided as is, for information only, with no warranty. Models, offers and rules change often, so check each site before you use it. The owner of this site is not liable for anything that happens from using this site or any linked site, including any content you make.</span></p>
+<h2><span class="i18n">6. Use it within the law</span></h2><p><span class="i18n">Do not use any listed tool to make content involving minors, of real people without their consent, or to undress, face swap or deepfake anyone. Follow the law where you live and each tool's own terms.</span></p>
+<h2><span class="i18n">7. Privacy</span></h2><p><span class="i18n">There are no accounts here. Your answer to the first-visit popup is saved only in your own browser (localStorage).</span></p>
+<h2><span class="i18n">8. Contact</span></h2><p><span class="i18n">Questions or credit issues:</span> <a href="https://x.com/alannnfx" target="_blank" rel="noopener"><span class="i18n">@alannnfx on X</span></a>.</p>
+<footer><span class="i18n">Made by</span> <a href="https://x.com/alannnfx" target="_blank" rel="noopener">@alannnfx</a></footer>
+</div><script src="/i18n-data.js"></script>
+<script>/* Language switcher + translations. Static, no dependencies.
+   Translatable text nodes are wrapped at build time in <span class="i18n">. */
+(function(){
+var LANGS=[['en','English','EN'],['hi','हिन्दी','हिं'],['es','Español','ES'],['pt','Português','PT'],['fr','Français','FR'],['de','Deutsch','DE'],['ru','Русский','RU'],['id','Bahasa Indonesia','ID'],['ja','日本語','JA'],['zh','简体中文','中文']];
+var HTMLLANG={en:'en',hi:'hi',es:'es',pt:'pt',fr:'fr',de:'de',ru:'ru',id:'id',ja:'ja',zh:'zh-Hans'};
+var KEY='nsfwai_lang_v1',D=document.documentElement;
+var T=window.I18N_DATA||{};
+function supported(c){c=String(c||'').toLowerCase();var b=c.split('-')[0];return LANGS.some(function(l){return l[0]===b})?b:null}
+function detect(){var s=null;try{s=localStorage.getItem(KEY)}catch(e){}
+  if(s&&supported(s)===s)return s;
+  var list=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];
+  for(var i=0;i<list.length;i++){var b=supported(list[i]);if(b)return b}
+  return 'en'}
+var cur='en';
+function norm(s){return String(s).replace(/\s+/g,' ').trim()}
+function t(en,lang){lang=lang||cur;if(lang==='en')return en;var d=T[lang];var v=d&&d[norm(en)];return v||en}
+function f(en,vars){var s=t(en);for(var k in vars)s=s.split('{'+k+'}').join(vars[k]);return s}
+/* split-word animation wrappers (span.rw > i) inside a unit are flattened before swapping text */
+function flatten(el){var rws=el.querySelectorAll('span.rw');if(!rws.length)return false;
+  for(var i=0;i<rws.length;i++){var r=rws[i];r.parentNode.replaceChild(document.createTextNode(r.textContent),r)}
+  el.normalize();return true}
+function resplitAll(units){if(!window.__i18nSplit)return;
+  var roots=[];units.forEach(function(u){var r=u.closest('h1,.bh h2,.lh h2,.big,.feat h3,.wqh,.gbox h2');if(r&&roots.indexOf(r)<0)roots.push(r)});
+  roots.forEach(function(r){window.__i18nSplit(r)})}
+function setText(el,txt){
+  /* keep leading/trailing whitespace of the original node */
+  var kids=[].slice.call(el.childNodes).filter(function(n){return n.nodeType===3});
+  var tn=kids[0];
+  if(kids.length>1){for(var i=1;i<kids.length;i++)el.removeChild(kids[i])}
+  if(!tn){tn=document.createTextNode('');el.insertBefore(tn,el.firstChild)}
+  tn.nodeValue=txt}
+function applyUnits(lang){
+  var units=[].slice.call(document.querySelectorAll('span.i18n')),changed=[];
+  units.forEach(function(u){
+    var en=u.getAttribute('data-en');
+    if(en===null){en=norm(u.textContent);u.setAttribute('data-en',en);
+      var raw=u.textContent;u.setAttribute('data-lead',/^\s/.test(raw)?'1':'');u.setAttribute('data-trail',/\s$/.test(raw)?'1':'')}
+    var tr=t(en,lang);
+    var want=(u.getAttribute('data-lead')?' ':'')+tr+(u.getAttribute('data-trail')?' ':'');
+    if(norm(u.textContent)!==norm(want)){flatten(u);setText(u,want);changed.push(u)}
+  });
+  if(changed.length)resplitAll(changed);
+}
+var ATTRS=['placeholder','aria-label','alt','title'];
+function applyAttrs(lang){
+  ATTRS.forEach(function(a){
+    var els=document.querySelectorAll('['+a+']');
+    for(var i=0;i<els.length;i++){var el=els[i];if(el.closest('svg')&&a!=='aria-label')continue;
+      var dk='data-en-'+a,en=el.getAttribute(dk);
+      if(en===null){en=el.getAttribute(a);if(!en)continue;el.setAttribute(dk,en)}
+      var m=en.match(/^(.*?)( official image| official sample video| official sample)$/);
+      var v;
+      if(m&&lang!=='en'){v=m[1]+' '+t(m[2].trim(),lang)}else v=t(en,lang);
+      if(el.getAttribute(a)!==v)el.setAttribute(a,v)}
+  });
+}
+function applyTitle(lang){var el=document.querySelector('title');if(!el)return;if(!el.getAttribute('data-en'))el.setAttribute('data-en',norm(el.textContent));el.textContent=t(el.getAttribute('data-en'),lang);
+  var md=document.querySelector('meta[name="description"]');if(md){if(!md.getAttribute('data-en'))md.setAttribute('data-en',md.getAttribute('content'));md.setAttribute('content',t(md.getAttribute('data-en'),lang))}}
+function applyMonths(lang){var m=document.getElementById('dm');if(!m)return;
+  for(var i=0;i<m.options.length;i++){var o=m.options[i];if(!o.value)continue;if(!o.getAttribute('data-en'))o.setAttribute('data-en',o.textContent);o.textContent=t(o.getAttribute('data-en'),lang)}}
+function buildMenus(){
+  [].slice.call(document.querySelectorAll('.langsw')).forEach(function(sw){
+    var menu=sw.querySelector('.langmenu');if(!menu||menu.childNodes.length)return;
+    LANGS.forEach(function(l){var li=document.createElement('li');li.setAttribute('role','option');li.setAttribute('data-lang',l[0]);li.setAttribute('tabindex','-1');li.lang=HTMLLANG[l[0]];
+      li.innerHTML='<span></span><svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.5"/></svg>';
+      li.firstChild.textContent=l[1];menu.appendChild(li)});
+  });
+}
+function syncUI(){
+  var short=(LANGS.filter(function(l){return l[0]===cur})[0]||LANGS[0])[2];
+  [].slice.call(document.querySelectorAll('.langsw')).forEach(function(sw){
+    sw.querySelector('.langcur').textContent=short;
+    var b=sw.querySelector('.langbtn');b.setAttribute('aria-label',t('Language')+': '+short);
+    [].slice.call(sw.querySelectorAll('.langmenu li')).forEach(function(li){var on=li.getAttribute('data-lang')===cur;li.setAttribute('aria-selected',on?'true':'false');li.classList.toggle('on',on)});
+  });
+}
+function apply(lang,save){
+  cur=lang;D.lang=HTMLLANG[lang]||lang;
+  applyUnits(lang);applyAttrs(lang);applyTitle(lang);applyMonths(lang);
+  if(save){try{localStorage.setItem(KEY,lang)}catch(e){}}
+  syncUI();
+  try{document.dispatchEvent(new CustomEvent('i18n',{detail:{lang:lang}}))}catch(e){}
+  D.classList.remove('i18n-wait');
+}
+function closeAll(except){[].slice.call(document.querySelectorAll('.langsw')).forEach(function(sw){if(sw===except)return;sw.querySelector('.langmenu').hidden=true;sw.querySelector('.langbtn').setAttribute('aria-expanded','false')})}
+function wire(){
+  [].slice.call(document.querySelectorAll('.langsw')).forEach(function(sw){
+    var btn=sw.querySelector('.langbtn'),menu=sw.querySelector('.langmenu');
+    function open(){closeAll(sw);menu.hidden=false;btn.setAttribute('aria-expanded','true');var on=menu.querySelector('li.on')||menu.querySelector('li');if(on)on.focus()}
+    function close(focus){menu.hidden=true;btn.setAttribute('aria-expanded','false');if(focus)btn.focus()}
+    btn.addEventListener('click',function(e){e.stopPropagation();if(menu.hidden)open();else close()});
+    btn.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();open()}});
+    menu.addEventListener('click',function(e){var li=e.target.closest('li');if(!li)return;apply(li.getAttribute('data-lang'),true);close(true)});
+    menu.addEventListener('keydown',function(e){var items=[].slice.call(menu.querySelectorAll('li')),i=items.indexOf(document.activeElement);
+      if(e.key==='ArrowDown'){e.preventDefault();items[(i+1)%items.length].focus()}
+      else if(e.key==='ArrowUp'){e.preventDefault();items[(i-1+items.length)%items.length].focus()}
+      else if(e.key==='Enter'||e.key===' '){e.preventDefault();if(i>-1){apply(items[i].getAttribute('data-lang'),true);close(true)}}
+      else if(e.key==='Escape'){close(true)}
+      else if(e.key==='Tab'){close()}});
+  });
+  document.addEventListener('click',function(e){if(!e.target.closest('.langsw'))closeAll()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+}
+window.I18N={t:t,f:f,get lang(){return cur},set:function(l){if(supported(l)===l)apply(l,true)}};
+function start(){buildMenus();wire();apply(detect(),false)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+</body></html>
