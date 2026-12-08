@@ -435,6 +435,10 @@ html:lang(ja) body,html:lang(zh-Hans) body{letter-spacing:0}
 @media (max-width:400px){.top{gap:10px}.top .logo{font-size:1.1rem}}
 .top .langmenu{right:auto;left:0}
 @media (min-width:700px){.top .langmenu{left:auto;right:0}}
+
+/* keep "Made by" on one line in the age gate top row on small screens */
+#gate .gby{white-space:nowrap}
+@media (max-width:430px){#gate .gtop{gap:6px}#gate .gby{gap:6px;font-size:.74rem}}
 </style>
 </head>
 <body>

@@ -59,7 +59,8 @@
   "Add mature female or an adult age to every prompt.": "Ajoutez mature female ou un âge adulte à chaque prompt.",
   "Add mature female and keep child, loli, petite in the negative.": "Ajoutez mature female et gardez child, loli, petite dans le negative.",
   "Add smoothmixrealism or realistic style to the prompt and run.": "Ajoutez smoothmixrealism ou realistic style au prompt et lancez.",
-  "smoothmixrealism, realistic style, smoothmixanime, anime style": "smoothmixrealism, realistic style, smoothmixanime, anime style"
+  "smoothmixrealism, realistic style, smoothmixanime, anime style": "smoothmixrealism, realistic style, smoothmixanime, anime style",
+  "Local model": "Modèle local"
  },
  "ru": {
   "Local": "Локально",
@@ -74,7 +75,8 @@
   "Add mature female or an adult age to every prompt.": "Добавляйте в каждый промпт mature female или возраст взрослого.",
   "Add mature female and keep child, loli, petite in the negative.": "Добавьте mature female и держите child, loli, petite в негативном промпте.",
   "Add smoothmixrealism or realistic style to the prompt and run.": "Добавьте smoothmixrealism или realistic style в промпт и запустите.",
-  "smoothmixrealism, realistic style, smoothmixanime, anime style": "smoothmixrealism, realistic style, smoothmixanime, anime style"
+  "smoothmixrealism, realistic style, smoothmixanime, anime style": "smoothmixrealism, realistic style, smoothmixanime, anime style",
+  "Local model": "Локальная модель"
  },
  "id": {
   "Day": "Hari",
@@ -127,7 +129,8 @@
   "Start the prompt with RAW photo or film photo for the most real look.": "最もリアルに見せるには、プロンプトを RAW photo か film photo で始めてください。",
   "smoothmixrealism, realistic style, smoothmixanime, anime style": "smoothmixrealism, realistic style, smoothmixanime, anime style",
   "Base Flux is SFW. The adult finetunes and LoRAs live on Civitai.": "ベースの Flux は SFW です。アダルト向けのファインチューンや LoRA は Civitai にあります。",
-  "{n} SHOWN": "{n} 件表示"
+  "{n} SHOWN": "{n} 件表示",
+  "Local model": "ローカルモデル"
  },
  "zh": {
   "Made by": "制作",
